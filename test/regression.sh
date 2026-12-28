@@ -1234,6 +1234,7 @@ for _g in \
     rustmacrocallcheck \
     rustmacroitemscheck \
     rustmacropathcheck \
+    rustpathkwcheck \
     rustqualcheck \
     rustrootscheck \
     rustturbofishcheck \
