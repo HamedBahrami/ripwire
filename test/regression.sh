@@ -1332,6 +1332,7 @@ for _g in \
     svectorcheck \
     swiftcheck \
     swiftmemberscheck \
+    swiftparamscheck \
     swiftshapecheck \
     tagspredicatecheck \
     tailsymtermscheck \
