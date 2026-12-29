@@ -34,6 +34,10 @@ SRC="$ROOT/src/quality.h"
 ING="$ROOT/src/ingest_cache.h"   # extraction-identity constants moved here (2026-08-29 ingest.cpp section split); the hashed CONCAT label keeps its historical spelling so the pin holds
 PIN="$ROOT/test/qschemetrip.hash"
 # RE-PIN LOG (the pin is a bare hash, so its justification has to live here).
+# 2026-12-29, fix/swift-params (S4, port of lane swift-params-073, rebased on main c5e2f5fc4): RE-PINNED ONCE with UPDATE_GOLDEN=1. Watched text:
+#   kParserVer and kIngestParserVerMirror 472 -> 478 (PLACEHOLDER above main's 472 and the open PRs' 474 and 476; rich 479; the landing
+#   renumbers): a Swift callable's params= counts the def's own `parameter` children (ingest_metrics.h countDefChildParams).
+#   kCacheVersion 66 and kQSnapCacheScheme unchanged. Nothing else moved. Hash 68a99a8b60…cb85b03585.
 # 2026-12-27, fix/query-depth-overflow (audit F8): RE-PINNED ONCE with UPDATE_GOLDEN=1. Watched text: kParserVer and
 #   kIngestParserVerMirror 470 -> 472 (placeholder above main's 470 (#1164, the Swift train); rich 473): vendored
 #   tree_sitter/002 captures calls past tree depth 65 535, so a 470 record of such a file is stale.

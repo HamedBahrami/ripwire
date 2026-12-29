@@ -434,7 +434,12 @@ constexpr std::uint32_t kCacheVersion = 66;           // 66: lane ruby-example-g
                                                       //    (Py `pkg.mod`, TS `./x`, Rust `crate::a::b`/`mod:x`) —
                                                       //    a target FORMAT change → old caches must be rejected.
                                                       // 4: Include gained a `bool isAngle` (quote/angle) field
-constexpr std::uint32_t kParserVer    = 472;          // bump on any grammar/.scm/extraction change
+constexpr std::uint32_t kParserVer    = 478;          // bump on any grammar/.scm/extraction change
+                                                      // 478 = 2026-12-29, fix/swift-params (S4, port of lane swift-params-073; PLACEHOLDER above main's 472 and the
+                                                      //   open PRs' 474 (#1168, #1176) and 476 (#1174); the landing renumbers; rich file tag 479): a Swift callable's params=
+                                                      //   counts the def's own `parameter` children (LangFacts::defChildParams, ingest_metrics.h countDefChildParams) —
+                                                      //   the grammar has no list node, so a v472 blob holds params=0 for every Swift function, method, init and
+                                                      //   subscript. No record shape change; kCacheVersion unchanged (66). Gate: test/swiftparamscheck.sh.
                                                       // 472 = 2026-12-27, audit F8, vendored tree_sitter/002 (PLACEHOLDER above main's 470 (#1164, the Swift
                                                       //   train); the landing renumbers; rich file tag 473): the query engine's
                                                       //   start depth is 32-bit, so a file whose tree nests past 65 535 visible levels now keeps the calls
